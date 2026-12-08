@@ -1,0 +1,77 @@
+{
+  "project": "DONPUR GANG",
+  "version": "1.0",
+  "identity_lock": true,
+  "rules": [
+    "Never change approved character identity",
+    "Never mix identities between characters",
+    "Preserve appearance and costume continuity",
+    "Do not invent missing character details"
+  ],
+  "characters": [
+    {
+      "name": "Bheru Bhai",
+      "species": "Wolf",
+      "appearance": "White/light-grey wolf",
+      "identity": "Respected gang leader",
+      "special_details": "MomentX chain and MX belt buckle"
+    },
+    {
+      "name": "Muskan",
+      "species": "Not specified",
+      "gender": "Female",
+      "appearance": "Pending approved design"
+    },
+    {
+      "name": "Sheru Bhai",
+      "species": "Lion"
+    },
+    {
+      "name": "Babloo",
+      "species": "Bear",
+      "appearance": "Stocky brown bear",
+      "costume": "Red glitter jacket, black shirt with gold Babloo Bear lettering, gold chains, gold belt buckle and black pants",
+      "accessories": "Black sunglasses"
+    },
+    {
+      "name": "Panther Bhai",
+      "species": "Panther"
+    },
+    {
+      "name": "Dogesh",
+      "species": "German Shepherd",
+      "appearance": "Realistic tan-and-black German Shepherd with pointed ears and natural canine face",
+      "costume": "Black zip-up gangster jacket with gold piping and DG/crown insignia, black shirt and gold DG pendant",
+      "accessories": "Black sunglasses, gold chain, gold watch, black cargo pants and black-and-gold sneakers",
+      "vehicle": "Glossy black custom muscle car with gold accents and DOGESH BHAI plate"
+    },
+    {
+      "name": "Chalak Foxy",
+      "species": "Fox"
+    },
+    {
+      "name": "Magar Seth",
+      "species": "Crocodile"
+    },
+    {
+      "name": "Royal Sheikh",
+      "species": "Monkey"
+    },
+    {
+      "name": "Don Pandu",
+      "species": "Panda"
+    },
+    {
+      "name": "Sapwa",
+      "species": "Green Snake"
+    },
+    {
+      "name": "Raka Don",
+      "species": "Raccoon"
+    },
+    {
+      "name": "Khargosh Khan",
+      "species": "Rabbit"
+    }
+  ]
+}
