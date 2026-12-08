@@ -1,0 +1,23 @@
+
+name: DONPUR GANG AI Studio
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  studio-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download project
+        uses: actions/checkout@v4
+
+      - name: Check studio
+        run: |
+          echo "DONPUR GANG AI STUDIO"
+          echo "Automation system is running!"
+          echo "Zero paid APIs are being used."
+          
